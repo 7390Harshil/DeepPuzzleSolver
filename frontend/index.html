@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deep Puzzle Solver Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-wrapper">
+    <header>
+        <h1>🧩 Deep Puzzle <span>Solver</span></h1>
+        <p id="status-text">Ready to solve</p>
+    </header>
+
+    <main class="main-container">
+        <!-- Control Panel -->
+        <section class="control-panel">
+            <div class="file-upload-wrapper">
+                <input type="file" id="fileInput" accept="image/*" hidden>
+                <button type="button" class="btn secondary" onclick="document.getElementById('fileInput').click()">
+                    📁 Select Image
+                </button>
+                <button type="button" id="solveBtn" class="btn primary">
+                    🚀 Solve Puzzle
+                </button>
+            </div>
+        </section>
+
+        <!-- Viewport Grid -->
+        <section class="viewport-grid">
+            <div class="image-viewport" id="input-viewport">
+                <div class="label">Input Image</div>
+                <div class="placeholder-icon">📸</div>
+                <img id="preview" src="" alt="Input Preview">
+            </div>
+
+            <div class="image-viewport" id="output-viewport">
+                <div class="label">Solved Result</div>
+                <div id="loader" class="loader"></div>
+                <div class="placeholder-icon">✨</div>
+                <img id="result" src="" alt="Output Result">
+            </div>
+        </section>
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
