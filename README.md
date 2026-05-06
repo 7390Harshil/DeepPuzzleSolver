@@ -2,7 +2,7 @@
 A full-stack web application that uses Deep Learning to solve puzzles from uploaded images. This project features a Flask backend and a clean HTML/JS frontend.
 
 🚀 Live Demo
-You can view the live project here: [Your Render URL Here]
+You can view the live project here: https://deeppuzzlesolver.onrender.com
 
 🛠️ Project Structure
 The project is organized into two main parts:
@@ -14,8 +14,8 @@ frontend/: Contains the user interface (index.html, style.css, script.js).
 ⚙️ Local Setup
 1. Clone the repository
 Bash
-git clone https://github.com/[your-username]/[your-repo-name].git
-cd [your-repo-name]
+git clone https://github.com/7390Harshil/DeepPuzzleSolver.git
+cd backend
 2. Set up the Backend
 It is recommended to use a virtual environment:
 
@@ -58,23 +58,6 @@ Result: The processed image is sent back and displayed to the user without brows
 🧰 Tech Stack
 Backend: Python, Flask, Gunicorn, Flask-CORS
 
-Deep Learning: (List your libraries here, e.g., TensorFlow, PyTorch, OpenCV)
+Deep Learning: Flask, Flask-CORS, Gunicorn , Numpy , Pandas , opencv-python
 
 Frontend: HTML5, CSS3, JavaScript
-
-How to add this to GitHub:
-In your VS Code, open the file named README.md (or create it if it's missing).
-
-Delete everything currently in it.
-
-Paste the content above.
-
-Replace the placeholders like [your-username] and [Your Render URL Here] with your actual details.
-
-Commit and Push:
-
-Bash
-git add README.md
-git commit -m "Add project documentation"
-git push
-This will make your GitHub page look professional and help others (or future you) understand the code!
